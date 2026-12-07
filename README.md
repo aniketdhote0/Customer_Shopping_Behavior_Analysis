@@ -192,5 +192,9 @@ Customer Shopping Behavior Analysis/
 │
 └── README.md
 
+<img width="1194" height="672" alt="Screenshot 2026-12-07 160655" src="https://github.com/user-attachments/assets/3aefb696-d3f6-42f9-91dc-157ae400d340" />
+
+
+
 ⭐ If you find this project useful, consider giving this repository a star!
 
